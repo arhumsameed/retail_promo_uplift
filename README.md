@@ -1,13 +1,13 @@
 # Retail Promotional Campaign Uplift Analysis
-## Rossmann Store Sales — Post Campaign Analysis Pipeline
+## Rossmann Store Sales - Post Campaign Analysis Pipeline
 
 An end-to-end analytical pipeline measuring the commercial impact of retail 
 promotions across 1,115 stores and 844,338 store-days. Built to mirror the 
-structure of a real Post Campaign Analysis (PCA) report — the kind produced 
+structure of a real Post Campaign Analysis (PCA) report - the kind produced 
 by retail media and data insight teams.
 
 Motivated by the analytical challenges faced by large franchise grocery 
-networks — where promotions are run across diverse store formats, competitive 
+networks - where promotions are run across diverse store formats, competitive 
 environments, and seasonal periods, and where the question is not just 
 "did the promotion work?" but "for which stores, at what cost, and for how long?"
 
@@ -15,7 +15,7 @@ environments, and seasonal periods, and where the question is not just
 
 ## Business Questions Answered
 
-1. Do promotions increase sales — and by how much?
+1. Do promotions increase sales - and by how much?
 2. Does the effect vary by store type?
 3. What other structural factors drive daily store sales?
 4. Is a non-linear model justified over a simpler linear approach?
@@ -38,16 +38,16 @@ directory as the notebook to run locally.
 
 Three-stage pipeline:
 
-**Stage 1 — Difference in Differences (DiD)**  
+**Stage 1 - Difference in Differences (DiD)**  
 Within-store comparison of promotion vs non-promotion days. Removes 
 permanent store-level differences to isolate the pure promotional effect.
 
-**Stage 2 — OLS Regression**  
+**Stage 2 - OLS Regression**  
 Controlled uplift estimate holding store type, day of week, month, 
 school holidays, and competition distance constant. Identifies which 
 factors independently drive sales variation.
 
-**Stage 3 — XGBoost + Permutation Importance**  
+**Stage 3 - XGBoost + Permutation Importance**  
 Non-linear model capturing interactions between promotion, store type, 
 season, and competition. Permutation importance ranks features by their 
 actual contribution to predictive accuracy.
